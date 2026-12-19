@@ -1,5 +1,6 @@
 ## 2026-12-19
 * Bump for nextcloud_client to mask failing and conflicting user unit.
+* Bump for keepassxc to force use packages from PPA
 
 ## 2026-10.15
 * Bump for keepassxc to install from flathub if ppa is not available
